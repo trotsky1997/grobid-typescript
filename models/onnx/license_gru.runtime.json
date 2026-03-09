@@ -1,0 +1,25 @@
+{
+  "family": "gru",
+  "architecture": "gru",
+  "inputNames": [
+    "word_input"
+  ],
+  "outputNames": [
+    "probabilities"
+  ],
+  "maxSequenceLength": 300,
+  "embeddingDimension": 300,
+  "numLabels": 10,
+  "labels": [
+    "CC-0",
+    "CC-BY",
+    "CC-BY-NC",
+    "CC-BY-NC-ND",
+    "CC-BY-SA",
+    "CC-BY-NC-SA",
+    "CC-BY-ND",
+    "copyright",
+    "other",
+    "undecided"
+  ]
+}

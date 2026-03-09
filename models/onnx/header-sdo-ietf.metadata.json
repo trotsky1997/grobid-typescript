@@ -1,0 +1,458 @@
+{
+  "labels": [
+    "I-<date>",
+    "<date>",
+    "I-<other>",
+    "<other>",
+    "I-<doctype>",
+    "<doctype>",
+    "I-<pubnum>",
+    "<pubnum>",
+    "I-<title>",
+    "<title>",
+    "I-<abstract>",
+    "<abstract>",
+    "I-<copyright>",
+    "<copyright>",
+    "<affiliation>",
+    "<address>",
+    "<email>",
+    "I-<email>",
+    "I-<group>",
+    "<group>",
+    "I-<author>",
+    "<author>",
+    "I-<affiliation>",
+    "I-<address>"
+  ],
+  "templates": [
+    {
+      "key": "u00",
+      "raw": "u00:%x[-4,0]",
+      "order": 1
+    },
+    {
+      "key": "u01",
+      "raw": "u01:%x[-3,0]",
+      "order": 1
+    },
+    {
+      "key": "u02",
+      "raw": "u02:%x[-2,0]",
+      "order": 1
+    },
+    {
+      "key": "u03",
+      "raw": "u03:%x[-1,0]",
+      "order": 1
+    },
+    {
+      "key": "u04",
+      "raw": "u04:%x[0,0]",
+      "order": 1
+    },
+    {
+      "key": "u05",
+      "raw": "u05:%x[1,0]",
+      "order": 1
+    },
+    {
+      "key": "u06",
+      "raw": "u06:%x[2,0]",
+      "order": 1
+    },
+    {
+      "key": "u07",
+      "raw": "u07:%x[3,0]",
+      "order": 1
+    },
+    {
+      "key": "u08",
+      "raw": "u08:%x[4,0]",
+      "order": 1
+    },
+    {
+      "key": "u09",
+      "raw": "u09:%x[-1,0]/%x[0,0]",
+      "order": 1
+    },
+    {
+      "key": "u0A",
+      "raw": "u0A:%x[0,0]/%x[1,0]",
+      "order": 1
+    },
+    {
+      "key": "u0B",
+      "raw": "u0B:%x[1,0]/%x[2,0]",
+      "order": 1
+    },
+    {
+      "key": "u0C",
+      "raw": "u0C:%x[-2,0]/%x[-1,0]",
+      "order": 1
+    },
+    {
+      "key": "u0D",
+      "raw": "u0D:%x[0,0]/%x[-1,28]",
+      "order": 1
+    },
+    {
+      "key": "u10",
+      "raw": "u10:%x[-2,1]",
+      "order": 1
+    },
+    {
+      "key": "u11",
+      "raw": "u11:%x[-1,1]",
+      "order": 1
+    },
+    {
+      "key": "u12",
+      "raw": "u12:%x[0,1]",
+      "order": 1
+    },
+    {
+      "key": "u13",
+      "raw": "u13:%x[1,1]",
+      "order": 1
+    },
+    {
+      "key": "u14",
+      "raw": "u14:%x[2,1]",
+      "order": 1
+    },
+    {
+      "key": "u20",
+      "raw": "u20:%x[0,2]",
+      "order": 1
+    },
+    {
+      "key": "u21",
+      "raw": "u21:%x[0,3]",
+      "order": 1
+    },
+    {
+      "key": "u22",
+      "raw": "u22:%x[0,4]",
+      "order": 1
+    },
+    {
+      "key": "u23",
+      "raw": "u23:%x[0,5]",
+      "order": 1
+    },
+    {
+      "key": "u30",
+      "raw": "u30:%x[0,6]",
+      "order": 1
+    },
+    {
+      "key": "u31",
+      "raw": "u31:%x[0,7]",
+      "order": 1
+    },
+    {
+      "key": "u32",
+      "raw": "u32:%x[0,8]",
+      "order": 1
+    },
+    {
+      "key": "u33",
+      "raw": "u33:%x[0,9]",
+      "order": 1
+    },
+    {
+      "key": "u40",
+      "raw": "u40:%x[-1,10]",
+      "order": 1
+    },
+    {
+      "key": "u41",
+      "raw": "u41:%x[0,10]",
+      "order": 1
+    },
+    {
+      "key": "u42",
+      "raw": "u42:%x[1,10]",
+      "order": 1
+    },
+    {
+      "key": "u50",
+      "raw": "u50:%x[-1,11]",
+      "order": 1
+    },
+    {
+      "key": "u51",
+      "raw": "u51:%x[0,11]",
+      "order": 1
+    },
+    {
+      "key": "u52",
+      "raw": "u52:%x[1,11]",
+      "order": 1
+    },
+    {
+      "key": "u60",
+      "raw": "u60:%x[-1,12]",
+      "order": 1
+    },
+    {
+      "key": "u61",
+      "raw": "u61:%x[0,12]",
+      "order": 1
+    },
+    {
+      "key": "u62",
+      "raw": "u62:%x[1,12]",
+      "order": 1
+    },
+    {
+      "key": "u60",
+      "raw": "u60:%x[-1,13]",
+      "order": 1
+    },
+    {
+      "key": "u61",
+      "raw": "u61:%x[0,13]",
+      "order": 1
+    },
+    {
+      "key": "u62",
+      "raw": "u62:%x[1,13]",
+      "order": 1
+    },
+    {
+      "key": "u70",
+      "raw": "u70:%x[-1,14]",
+      "order": 1
+    },
+    {
+      "key": "u71",
+      "raw": "u71:%x[0,14]",
+      "order": 1
+    },
+    {
+      "key": "u72",
+      "raw": "u72:%x[1,14]",
+      "order": 1
+    },
+    {
+      "key": "u80",
+      "raw": "u80:%x[-1,15]",
+      "order": 1
+    },
+    {
+      "key": "u81",
+      "raw": "u81:%x[0,15]",
+      "order": 1
+    },
+    {
+      "key": "u82",
+      "raw": "u82:%x[1,15]",
+      "order": 1
+    },
+    {
+      "key": "u90",
+      "raw": "u90:%x[-1,16]",
+      "order": 1
+    },
+    {
+      "key": "u91",
+      "raw": "u91:%x[0,16]",
+      "order": 1
+    },
+    {
+      "key": "u92",
+      "raw": "u92:%x[1,16]",
+      "order": 1
+    },
+    {
+      "key": "uA0",
+      "raw": "uA0:%x[0,17]",
+      "order": 1
+    },
+    {
+      "key": "uA1",
+      "raw": "uA1:%x[1,17]",
+      "order": 1
+    },
+    {
+      "key": "uA2",
+      "raw": "uA2:%x[-1,17]",
+      "order": 1
+    },
+    {
+      "key": "uA3",
+      "raw": "uA3:%x[0,17]/%x[1,17]",
+      "order": 1
+    },
+    {
+      "key": "uA4",
+      "raw": "uA4:%x[-1,17]/%x[0,17]",
+      "order": 1
+    },
+    {
+      "key": "uB0",
+      "raw": "uB0:%x[0,18]",
+      "order": 1
+    },
+    {
+      "key": "uB1",
+      "raw": "uB1:%x[-1,18]",
+      "order": 1
+    },
+    {
+      "key": "uB2",
+      "raw": "uB2:%x[1,18]",
+      "order": 1
+    },
+    {
+      "key": "uC0",
+      "raw": "uC0:%x[0,19]",
+      "order": 1
+    },
+    {
+      "key": "uC1",
+      "raw": "uC1:%x[-1,19]",
+      "order": 1
+    },
+    {
+      "key": "uC2",
+      "raw": "uC2:%x[1,19]",
+      "order": 1
+    },
+    {
+      "key": "uD0",
+      "raw": "uD0:%x[0,19]",
+      "order": 1
+    },
+    {
+      "key": "uD1",
+      "raw": "uD1:%x[0,20]",
+      "order": 1
+    },
+    {
+      "key": "uD2",
+      "raw": "uD2:%x[0,21]",
+      "order": 1
+    },
+    {
+      "key": "uD3",
+      "raw": "uD3:%x[0,22]",
+      "order": 1
+    },
+    {
+      "key": "uD4",
+      "raw": "uD4:%x[0,23]",
+      "order": 1
+    },
+    {
+      "key": "uD5",
+      "raw": "uD5:%x[0,24]",
+      "order": 1
+    },
+    {
+      "key": "uD6",
+      "raw": "uD6:%x[0,25]",
+      "order": 1
+    },
+    {
+      "key": "uD7",
+      "raw": "uD7:%x[0,26]",
+      "order": 1
+    },
+    {
+      "key": "uD8",
+      "raw": "uD8:%x[0,27]",
+      "order": 1
+    },
+    {
+      "key": "uDI",
+      "raw": "uDI:%x[1,19]",
+      "order": 1
+    },
+    {
+      "key": "uDJ",
+      "raw": "uDJ:%x[1,20]",
+      "order": 1
+    },
+    {
+      "key": "uDK",
+      "raw": "uDK:%x[1,21]",
+      "order": 1
+    },
+    {
+      "key": "uDL",
+      "raw": "uDL:%x[1,22]",
+      "order": 1
+    },
+    {
+      "key": "uDM",
+      "raw": "uDM:%x[1,23]",
+      "order": 1
+    },
+    {
+      "key": "uDN",
+      "raw": "uDN:%x[1,24]",
+      "order": 1
+    },
+    {
+      "key": "uDO",
+      "raw": "uDO:%x[1,25]",
+      "order": 1
+    },
+    {
+      "key": "uDP",
+      "raw": "uDP:%x[1,26]",
+      "order": 1
+    },
+    {
+      "key": "uDQ",
+      "raw": "uDQ:%x[1,27]",
+      "order": 1
+    },
+    {
+      "key": "uE0",
+      "raw": "uE0:%x[0,28]",
+      "order": 1
+    },
+    {
+      "key": "uE1",
+      "raw": "uE1:%x[-1,28]",
+      "order": 1
+    },
+    {
+      "key": "uE2",
+      "raw": "uE2:%x[-2,28]",
+      "order": 1
+    },
+    {
+      "key": "uE3",
+      "raw": "uE3:%x[1,28]",
+      "order": 1
+    },
+    {
+      "key": "uE4",
+      "raw": "uE4:%x[2,28]",
+      "order": 1
+    },
+    {
+      "key": "uF0",
+      "raw": "uF0:%x[-1,29]",
+      "order": 1
+    },
+    {
+      "key": "uF1",
+      "raw": "uF1:%x[0,29]",
+      "order": 1
+    },
+    {
+      "key": "uF2",
+      "raw": "uF2:%x[1,29]",
+      "order": 1
+    }
+  ],
+  "unary_feature_count": 33109,
+  "bigram_feature_raw": "b",
+  "bigram_feature_key": "b"
+}

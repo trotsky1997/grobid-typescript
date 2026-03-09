@@ -1,0 +1,519 @@
+{
+  "labels": [
+    "I-<other>",
+    "<other>",
+    "I-<funderName>",
+    "<funderName>",
+    "I-<grantNumber>",
+    "<grantNumber>",
+    "I-<person>",
+    "<person>",
+    "I-<programName>",
+    "<programName>",
+    "I-<grantName>",
+    "<grantName>",
+    "I-<projectName>",
+    "<projectName>",
+    "I-<affiliation>",
+    "<affiliation>",
+    "I-<institution>",
+    "<institution>",
+    "I-<infrastructure>",
+    "<infrastructure>"
+  ],
+  "templates": [
+    {
+      "key": "u00",
+      "raw": "u00:%x[-3,0]",
+      "order": 1
+    },
+    {
+      "key": "u01",
+      "raw": "u01:%x[-2,0]",
+      "order": 1
+    },
+    {
+      "key": "u02",
+      "raw": "u02:%x[-1,0]",
+      "order": 1
+    },
+    {
+      "key": "u03",
+      "raw": "u03:%x[0,0]",
+      "order": 1
+    },
+    {
+      "key": "u04",
+      "raw": "u04:%x[1,0]",
+      "order": 1
+    },
+    {
+      "key": "u05",
+      "raw": "u05:%x[2,0]",
+      "order": 1
+    },
+    {
+      "key": "u06",
+      "raw": "u06:%x[3,0]",
+      "order": 1
+    },
+    {
+      "key": "u07",
+      "raw": "u07:%x[-1,0]/%x[0,0]",
+      "order": 1
+    },
+    {
+      "key": "u08",
+      "raw": "u08:%x[0,0]/%x[1,0]",
+      "order": 1
+    },
+    {
+      "key": "u09",
+      "raw": "u09:%x[1,0]/%x[2,0]",
+      "order": 1
+    },
+    {
+      "key": "u0A",
+      "raw": "u0A:%x[-2,0]/%x[-1,0]",
+      "order": 1
+    },
+    {
+      "key": "u10",
+      "raw": "u10:%x[-2,1]",
+      "order": 1
+    },
+    {
+      "key": "u11",
+      "raw": "u11:%x[-1,1]",
+      "order": 1
+    },
+    {
+      "key": "u12",
+      "raw": "u12:%x[0,1]",
+      "order": 1
+    },
+    {
+      "key": "u13",
+      "raw": "u13:%x[1,1]",
+      "order": 1
+    },
+    {
+      "key": "u14",
+      "raw": "u14:%x[2,1]",
+      "order": 1
+    },
+    {
+      "key": "u20",
+      "raw": "u20:%x[0,2]",
+      "order": 1
+    },
+    {
+      "key": "u21",
+      "raw": "u21:%x[0,3]",
+      "order": 1
+    },
+    {
+      "key": "u22",
+      "raw": "u22:%x[0,4]",
+      "order": 1
+    },
+    {
+      "key": "u23",
+      "raw": "u23:%x[0,5]",
+      "order": 1
+    },
+    {
+      "key": "u30",
+      "raw": "u30:%x[0,6]",
+      "order": 1
+    },
+    {
+      "key": "u31",
+      "raw": "u31:%x[0,7]",
+      "order": 1
+    },
+    {
+      "key": "u32",
+      "raw": "u32:%x[0,8]",
+      "order": 1
+    },
+    {
+      "key": "u33",
+      "raw": "u33:%x[0,9]",
+      "order": 1
+    },
+    {
+      "key": "u40",
+      "raw": "u40:%x[-1,10]",
+      "order": 1
+    },
+    {
+      "key": "u41",
+      "raw": "u41:%x[0,10]",
+      "order": 1
+    },
+    {
+      "key": "u42",
+      "raw": "u42:%x[1,10]",
+      "order": 1
+    },
+    {
+      "key": "u50",
+      "raw": "u50:%x[0,11]",
+      "order": 1
+    },
+    {
+      "key": "u51",
+      "raw": "u51:%x[1,11]",
+      "order": 1
+    },
+    {
+      "key": "u52",
+      "raw": "u52:%x[-1,11]",
+      "order": 1
+    },
+    {
+      "key": "u53",
+      "raw": "u53:%x[0,11]/%x[1,11]",
+      "order": 1
+    },
+    {
+      "key": "u54",
+      "raw": "u54:%x[-1,11]/%x[0,11]",
+      "order": 1
+    },
+    {
+      "key": "u60",
+      "raw": "u60:%x[0,12]",
+      "order": 1
+    },
+    {
+      "key": "u61",
+      "raw": "u61:%x[-1,12]",
+      "order": 1
+    },
+    {
+      "key": "u62",
+      "raw": "u62:%x[1,12]",
+      "order": 1
+    },
+    {
+      "key": "u70",
+      "raw": "u70:%x[0,13]",
+      "order": 1
+    },
+    {
+      "key": "u71",
+      "raw": "u71:%x[-1,13]",
+      "order": 1
+    },
+    {
+      "key": "u72",
+      "raw": "u72:%x[1,13]",
+      "order": 1
+    },
+    {
+      "key": "u80",
+      "raw": "u80:%x[0,14]",
+      "order": 1
+    },
+    {
+      "key": "u82",
+      "raw": "u82:%x[-1,14]",
+      "order": 1
+    },
+    {
+      "key": "u84",
+      "raw": "u84:%x[1,14]",
+      "order": 1
+    },
+    {
+      "key": "u80",
+      "raw": "u80:%x[0,15]",
+      "order": 1
+    },
+    {
+      "key": "u82",
+      "raw": "u82:%x[-1,15]",
+      "order": 1
+    },
+    {
+      "key": "u84",
+      "raw": "u84:%x[1,15]",
+      "order": 1
+    },
+    {
+      "key": "u90",
+      "raw": "u90:%x[0,16]",
+      "order": 1
+    },
+    {
+      "key": "u91",
+      "raw": "u91:%x[-1,16]",
+      "order": 1
+    },
+    {
+      "key": "u92",
+      "raw": "u92:%x[-2,16]",
+      "order": 1
+    },
+    {
+      "key": "u93",
+      "raw": "u93:%x[1,16]",
+      "order": 1
+    },
+    {
+      "key": "u94",
+      "raw": "u94:%x[2,16]",
+      "order": 1
+    },
+    {
+      "key": "u00",
+      "raw": "u00:%x[-3,0]",
+      "order": 1
+    },
+    {
+      "key": "u01",
+      "raw": "u01:%x[-2,0]",
+      "order": 1
+    },
+    {
+      "key": "u02",
+      "raw": "u02:%x[-1,0]",
+      "order": 1
+    },
+    {
+      "key": "u03",
+      "raw": "u03:%x[0,0]",
+      "order": 1
+    },
+    {
+      "key": "u04",
+      "raw": "u04:%x[1,0]",
+      "order": 1
+    },
+    {
+      "key": "u05",
+      "raw": "u05:%x[2,0]",
+      "order": 1
+    },
+    {
+      "key": "u06",
+      "raw": "u06:%x[3,0]",
+      "order": 1
+    },
+    {
+      "key": "u07",
+      "raw": "u07:%x[-1,0]/%x[0,0]",
+      "order": 1
+    },
+    {
+      "key": "u08",
+      "raw": "u08:%x[0,0]/%x[1,0]",
+      "order": 1
+    },
+    {
+      "key": "u09",
+      "raw": "u09:%x[1,0]/%x[2,0]",
+      "order": 1
+    },
+    {
+      "key": "u0A",
+      "raw": "u0A:%x[-2,0]/%x[-1,0]",
+      "order": 1
+    },
+    {
+      "key": "u10",
+      "raw": "u10:%x[-2,1]",
+      "order": 1
+    },
+    {
+      "key": "u11",
+      "raw": "u11:%x[-1,1]",
+      "order": 1
+    },
+    {
+      "key": "u12",
+      "raw": "u12:%x[0,1]",
+      "order": 1
+    },
+    {
+      "key": "u13",
+      "raw": "u13:%x[1,1]",
+      "order": 1
+    },
+    {
+      "key": "u14",
+      "raw": "u14:%x[2,1]",
+      "order": 1
+    },
+    {
+      "key": "u20",
+      "raw": "u20:%x[0,2]",
+      "order": 1
+    },
+    {
+      "key": "u21",
+      "raw": "u21:%x[0,3]",
+      "order": 1
+    },
+    {
+      "key": "u22",
+      "raw": "u22:%x[0,4]",
+      "order": 1
+    },
+    {
+      "key": "u23",
+      "raw": "u23:%x[0,5]",
+      "order": 1
+    },
+    {
+      "key": "u30",
+      "raw": "u30:%x[0,6]",
+      "order": 1
+    },
+    {
+      "key": "u31",
+      "raw": "u31:%x[0,7]",
+      "order": 1
+    },
+    {
+      "key": "u32",
+      "raw": "u32:%x[0,8]",
+      "order": 1
+    },
+    {
+      "key": "u33",
+      "raw": "u33:%x[0,9]",
+      "order": 1
+    },
+    {
+      "key": "u40",
+      "raw": "u40:%x[-1,10]",
+      "order": 1
+    },
+    {
+      "key": "u41",
+      "raw": "u41:%x[0,10]",
+      "order": 1
+    },
+    {
+      "key": "u42",
+      "raw": "u42:%x[1,10]",
+      "order": 1
+    },
+    {
+      "key": "u50",
+      "raw": "u50:%x[0,11]",
+      "order": 1
+    },
+    {
+      "key": "u51",
+      "raw": "u51:%x[1,11]",
+      "order": 1
+    },
+    {
+      "key": "u52",
+      "raw": "u52:%x[-1,11]",
+      "order": 1
+    },
+    {
+      "key": "u53",
+      "raw": "u53:%x[0,11]/%x[1,11]",
+      "order": 1
+    },
+    {
+      "key": "u54",
+      "raw": "u54:%x[-1,11]/%x[0,11]",
+      "order": 1
+    },
+    {
+      "key": "u60",
+      "raw": "u60:%x[0,12]",
+      "order": 1
+    },
+    {
+      "key": "u61",
+      "raw": "u61:%x[-1,12]",
+      "order": 1
+    },
+    {
+      "key": "u62",
+      "raw": "u62:%x[1,12]",
+      "order": 1
+    },
+    {
+      "key": "u70",
+      "raw": "u70:%x[0,13]",
+      "order": 1
+    },
+    {
+      "key": "u71",
+      "raw": "u71:%x[-1,13]",
+      "order": 1
+    },
+    {
+      "key": "u72",
+      "raw": "u72:%x[1,13]",
+      "order": 1
+    },
+    {
+      "key": "u80",
+      "raw": "u80:%x[0,14]",
+      "order": 1
+    },
+    {
+      "key": "u82",
+      "raw": "u82:%x[-1,14]",
+      "order": 1
+    },
+    {
+      "key": "u84",
+      "raw": "u84:%x[1,14]",
+      "order": 1
+    },
+    {
+      "key": "u80",
+      "raw": "u80:%x[0,15]",
+      "order": 1
+    },
+    {
+      "key": "u82",
+      "raw": "u82:%x[-1,15]",
+      "order": 1
+    },
+    {
+      "key": "u84",
+      "raw": "u84:%x[1,15]",
+      "order": 1
+    },
+    {
+      "key": "u90",
+      "raw": "u90:%x[0,16]",
+      "order": 1
+    },
+    {
+      "key": "u91",
+      "raw": "u91:%x[-1,16]",
+      "order": 1
+    },
+    {
+      "key": "u92",
+      "raw": "u92:%x[-2,16]",
+      "order": 1
+    },
+    {
+      "key": "u93",
+      "raw": "u93:%x[1,16]",
+      "order": 1
+    },
+    {
+      "key": "u94",
+      "raw": "u94:%x[2,16]",
+      "order": 1
+    }
+  ],
+  "unary_feature_count": 359745,
+  "bigram_feature_raw": "b",
+  "bigram_feature_key": "b"
+}

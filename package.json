@@ -1,0 +1,27 @@
+{
+  "name": "@local/pdf-infer-typescript",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Pure TypeScript PDF inference extractor (no Java runtime)",
+  "type": "module",
+  "bin": {
+    "pdf-infer-ts": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "compile-models": "bash ./scripts/compile_core_models.sh"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "mupdf": "^1.27.0",
+    "onnxruntime-node": "^1.24.0",
+    "pdf-parse": "^1.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.3.0",
+    "typescript": "^5.9.2"
+  }
+}
